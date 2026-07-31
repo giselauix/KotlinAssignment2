@@ -2,7 +2,7 @@
 
 ## Android Development – MWD3B
 
-**Student:** Gisela Burgos  
+**Student:** Amalia Binilla  
 **Program:** Mobile & Web Development Using AI  
 **Institution:** triOS College  
 **Language:** Kotlin  
